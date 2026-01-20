@@ -1,4 +1,4 @@
-# Day-4-Project
+# Project 4
 
 # Rock Paper Scissors game
 
